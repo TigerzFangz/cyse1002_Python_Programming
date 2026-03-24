@@ -1,0 +1,10 @@
+SUCCESS: admin logged in
+FAILED: guest wrong password
+SUCCESS: student logged in
+FAILED: root too many attempts
+FAILED: test password expired
+SUCCESS: alice logged in
+FAILED: user1 wrong password
+SUCCESS: bob logged in
+FAILED: guest wrong password
+SUCCESS: manager logged in

@@ -1,0 +1,6 @@
+1. My name is Matthew Badzik.
+2. My birth month is September.
+3. My favourite color is Green.
+4. My favourite drink is Pina Colada.
+5. My favourite hobby is learning Python.
+6. My favourite place is the Redwood Forest.
